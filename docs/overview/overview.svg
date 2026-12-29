@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 1116" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Plant Phenology Ontology (PPO) architecture</title>
+<desc id="d">Top level: Continuants, Occurrents; Reused ontologies: Plant Ontology, Gene Ontology, Uberon anatomy; Domain: plant phenological trait, reproductive structure, strobilus development stage, non-senesced flower, true leaf, non-senesced megasporangiate strobilus, new vegetative shoot system, non-dormant reproductive bud</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Plant Phenology Ontology (PPO)</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Observable stages in the life of a plant</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">576 classes · 40 properties</text>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Top level</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Basic Formal Ontology,</text>
+<text x="46.0" y="251.0" font-size="13" fill="#4c5d69" font-weight="400">ISO/IEC 21838-2</text>
+<rect x="24" y="409.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="409.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="443.0" font-size="18" fill="#23617a" font-weight="700">Reused ontologies</text>
+<text x="46.0" y="466.0" font-size="13" fill="#4c5d69" font-weight="400">Terms imported from other</text>
+<text x="46.0" y="484.0" font-size="13" fill="#4c5d69" font-weight="400">OBO projects</text>
+<rect x="24" y="617.0" width="1710.0" height="385.0" rx="16" fill="#e2f3f1"/><rect x="24" y="617.0" width="6" height="385.0" rx="3" fill="#008881"/>
+<text x="46.0" y="651.0" font-size="18" fill="#008881" font-weight="700">Domain</text>
+<text x="46.0" y="674.0" font-size="13" fill="#4c5d69" font-weight="400">Main branches defined here</text>
+<path d="M1000.0 429.0L1000.0 347.2Q1000.0 338.2 991.0 338.2L800.0 338.2Q791.0 338.2 791.0 329.2L791.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M634.0 429.0L634.0 407.8Q634.0 398.8 643.0 398.8L1184.0 398.8Q1193.0 398.8 1193.0 389.8L1193.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1366.0 429.0L1366.0 407.8Q1366.0 398.8 1357.0 398.8L1202.0 398.8Q1193.0 398.8 1193.0 389.8L1193.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M835.0 637.0L835.0 614.0Q835.0 605.0 844.0 605.0L965.0 605.0Q974.0 605.0 974.0 596.0L974.0 541.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1183.0 637.0L1183.0 614.0Q1183.0 605.0 1174.0 605.0L983.0 605.0Q974.0 605.0 974.0 596.0L974.0 541.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M451.0 637.0L451.0 614.0Q451.0 605.0 460.0 605.0L965.0 605.0Q974.0 605.0 974.0 596.0L974.0 541.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M451.0 870.0L451.0 848.8Q451.0 839.8 460.0 839.8L617.0 839.8Q626.0 839.8 626.0 830.8L626.0 614.0Q626.0 605.0 635.0 605.0L965.0 605.0Q974.0 605.0 974.0 596.0L974.0 541.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1165.0 870.0L1165.0 848.8Q1165.0 839.8 1156.0 839.8L635.0 839.8Q626.0 839.8 626.0 830.8L626.0 614.0Q626.0 605.0 635.0 605.0L965.0 605.0Q974.0 605.0 974.0 596.0L974.0 541.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M817.0 870.0L817.0 848.8Q817.0 839.8 808.0 839.8L635.0 839.8Q626.0 839.8 626.0 830.8L626.0 614.0Q626.0 605.0 635.0 605.0L965.0 605.0Q974.0 605.0 974.0 596.0L974.0 541.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1549.0 870.0L1549.0 848.8Q1549.0 839.8 1540.0 839.8L635.0 839.8Q626.0 839.8 626.0 830.8L626.0 614.0Q626.0 605.0 635.0 605.0L965.0 605.0Q974.0 605.0 974.0 596.0L974.0 541.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1549.0 637.0L1549.0 582.0Q1549.0 573.0 1540.0 573.0L1019.0 573.0Q1010.0 573.0 1010.0 564.0L1010.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1549.0 637.0L1549.0 582.0Q1549.0 573.0 1540.0 573.0L1019.0 573.0Q1010.0 573.0 1010.0 564.0L1010.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1193.0 870.0L1193.0 788.2Q1193.0 779.2 1193.0 770.2L1193.0 749.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1193.0 870.0L1193.0 788.2Q1193.0 779.2 1193.0 770.2L1193.0 749.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M827.0 749.0L827.0 800.5Q827.0 809.5 836.0 809.5L1148.0 809.5Q1157.0 809.5 1157.0 800.5L1157.0 749.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M827.0 749.0L827.0 800.5Q827.0 809.5 836.0 809.5L1148.0 809.5Q1157.0 809.5 1157.0 800.5L1157.0 749.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M791.0 749.0L791.0 770.2Q791.0 779.2 782.0 779.2L452.0 779.2Q443.0 779.2 443.0 770.2L443.0 749.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M791.0 749.0L791.0 770.2Q791.0 779.2 782.0 779.2L452.0 779.2Q443.0 779.2 443.0 770.2L443.0 749.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M799.0 637.0L799.0 582.0Q799.0 573.0 790.0 573.0L635.0 573.0Q626.0 573.0 626.0 564.0L626.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M799.0 637.0L799.0 582.0Q799.0 573.0 790.0 573.0L635.0 573.0Q626.0 573.0 626.0 564.0L626.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1157.0 308.0L1157.0 359.5Q1157.0 368.5 1148.0 368.5L836.0 368.5Q827.0 368.5 827.0 359.5L827.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1157.0 308.0L1157.0 359.5Q1157.0 368.5 1148.0 368.5L836.0 368.5Q827.0 368.5 827.0 359.5L827.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="1237.0" y="562.0" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1279.5" y="577.5" font-size="13" fill="#8a4315" text-anchor="middle">quality of</text>
+<rect x="1133.2" y="768.2" width="119.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1193.0" y="783.8" font-size="13" fill="#8a4315" text-anchor="middle">participates in</text>
+<rect x="932.2" y="798.5" width="119.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="992.0" y="814.0" font-size="13" fill="#8a4315" text-anchor="middle">participates in</text>
+<rect x="553.8" y="768.2" width="126.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="617.0" y="783.8" font-size="13" fill="#8a4315" text-anchor="middle">has visible part</text>
+<rect x="652.8" y="562.0" width="119.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="712.5" y="577.5" font-size="13" fill="#8a4315" text-anchor="middle">participates in</text>
+<rect x="932.2" y="357.5" width="119.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="992.0" y="373.0" font-size="13" fill="#8a4315" text-anchor="middle">has participant</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Continuants</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">5</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >independent continuant</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >characteristic</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >generically dependent continuant</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Occurrents</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">3</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >process</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >spatiotemporal region</text>
+<rect x="874.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M874.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="886.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Plant Ontology</text>
+<text x="1098.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">127</text>
+<text x="886.0" y="483.0" font-size="13.5" fill="#19242d" >plant anatomical entity</text>
+<text x="886.0" y="504.0" font-size="13.5" fill="#19242d" >plant structure development stage</text>
+<text x="886.0" y="525.0" font-size="13.5" fill="#19242d" >fruit</text>
+<rect x="508.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M508.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="520.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Gene Ontology</text>
+<text x="732.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">31</text>
+<text x="520.0" y="483.0" font-size="13.5" fill="#19242d" >developmental process</text>
+<text x="520.0" y="504.0" font-size="13.5" fill="#19242d" >multicellular organismal process</text>
+<text x="520.0" y="525.0" font-size="13.5" fill="#19242d" >reproductive process</text>
+<rect x="1240.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1240.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1252.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Uberon anatomy</text>
+<text x="1464.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">3</text>
+<text x="1252.0" y="483.0" font-size="13.5" fill="#19242d" >anatomical entity</text>
+<text x="1252.0" y="504.0" font-size="13.5" fill="#19242d" >life cycle stage</text>
+<rect x="1423.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Plant phenological trait</text>
+<text x="1647.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">273</text>
+<text x="1435.0" y="691.0" font-size="13.5" fill="#19242d" >plant structure presence</text>
+<text x="1435.0" y="712.0" font-size="13.5" fill="#19242d" >abscised plant structure presence</text>
+<rect x="691.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Reproductive structure</text>
+<text x="915.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">32</text>
+<text x="703.0" y="691.0" font-size="13.5" fill="#19242d" >dormant reproductive bud</text>
+<text x="703.0" y="712.0" font-size="13.5" fill="#19242d" >simple fruit or compound fruit</text>
+<text x="703.0" y="733.0" font-size="13.5" fill="#19242d" >dehisced megasporangiate strobil…</text>
+<rect x="1057.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="660.0" font-size="13" fill="#fff" font-weight="700">Strobilus development stage</text>
+<text x="1281.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">12</text>
+<text x="1069.0" y="691.0" font-size="13.5" fill="#19242d" >megasporangiate strobilus develo…</text>
+<text x="1069.0" y="712.0" font-size="13.5" fill="#19242d" >microsporangiate strobilus devel…</text>
+<rect x="325.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Non-senesced flower</text>
+<text x="549.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">11</text>
+<text x="337.0" y="691.0" font-size="13.5" fill="#19242d" >open flower</text>
+<text x="337.0" y="712.0" font-size="13.5" fill="#19242d" >unopened flower</text>
+<text x="337.0" y="733.0" font-size="13.5" fill="#19242d" >non-senesced staminate flower</text>
+<rect x="325.0" y="870.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 880.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="893.0" font-size="15" fill="#fff" font-weight="700">True leaf</text>
+<text x="549.0" y="893.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">11</text>
+<text x="337.0" y="924.0" font-size="13.5" fill="#19242d" >unfolded true leaf</text>
+<text x="337.0" y="945.0" font-size="13.5" fill="#19242d" >expanding true leaf</text>
+<rect x="1057.0" y="870.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 880.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="893.0" font-size="13" fill="#fff" font-weight="700">Non-senesced megasporangiat…</text>
+<text x="1281.0" y="893.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">6</text>
+<text x="1069.0" y="924.0" font-size="13.5" fill="#19242d" >open megasporangiate strobilus</text>
+<text x="1069.0" y="945.0" font-size="13.5" fill="#19242d" >unopened megasporangiate strobil…</text>
+<rect x="691.0" y="870.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 880.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="893.0" font-size="13" fill="#fff" font-weight="700">New vegetative shoot system</text>
+<text x="915.0" y="893.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">5</text>
+<text x="703.0" y="924.0" font-size="13.5" fill="#19242d" >new above-ground shoot-borne veg…</text>
+<text x="703.0" y="945.0" font-size="13.5" fill="#19242d" >new vegetative shoot system emer…</text>
+<rect x="1423.0" y="870.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 880.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="893.0" font-size="13" fill="#fff" font-weight="700">Non-dormant reproductive bud</text>
+<text x="1647.0" y="893.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">5</text>
+<text x="1435.0" y="924.0" font-size="13.5" fill="#19242d" >non-dormant flower bud</text>
+<text x="1435.0" y="945.0" font-size="13.5" fill="#19242d" >non-dormant inflorescence bud</text>
+<text x="46.0" y="1040.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 1036.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="1040.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 1036.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="1040.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="588.0" y="1040.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 1060.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="1088.0" font-size="13" fill="#4c5d69" >Source: PPO, repository release</text>
+</svg>
