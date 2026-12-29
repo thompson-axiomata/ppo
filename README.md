@@ -1,8 +1,12 @@
-## Plant Phenology Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Plant Phenology Ontology · Independent study guide
 
 [Explore Plant Phenology Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#ppo-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/ppo/) · [Publisher resource](https://obofoundry.org/ontology/ppo.html)
 
 2026-05-06 · PPO developers. Release OWL, including its merged imports. [Publisher download](https://raw.githubusercontent.com/PlantPhenoOntology/ppo/a30510cc40bf486a6dc92f435e752608e0d81e84/ppo.owl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Plant Phenology Ontology (PPO) architecture: top level, reused ontologies, domain"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/ppo/"><img src="https://raw.githubusercontent.com/thompson-axiomata/ppo/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Plant Phenology Ontology, 32 of its best-connected classes"></a></p>
 
